@@ -1,33 +1,17 @@
 # Hi, I'm Abdelrahman Abouismail 👋
 
-Junior Angular Developer based in Riyadh, Saudi Arabia.
+Junior Front-End Developer based in Riyadh, Saudi Arabia, focused on Angular and building with React.
 
 ## Tech Stack
-- Angular
-- TypeScript
-- Node.js
-- Express
+- Angular · React · TypeScript · RxJS
+- Node.js · Express · REST APIs · JWT
+- Tailwind CSS · PrimeNG · Angular Material
 
 ## Projects
-- [front](https://github.com/abuoismal/front) — Angular front-end project
-- [tasks-BE-main](https://github.com/abuoismal/tasks-BE-main) — task management back end
-- [anglar2](https://github.com/abuoismal/anglar2) — Angular project
-- [copilot-pomodoro](https://github.com/abuoismal/copilot-pomodoro) — Pomodoro app built with GitHub Copilot
+- [merchant-operations-platform](https://github.com/abuoismal/merchant-operations-platform) — Arabic-first merchant operations dashboard with React, TypeScript and Tailwind CSS; mock API with loading/error/empty states and local persistence
+- [front](https://github.com/abuoismal/front) — Angular task management front end with admin and user apps, route guards, reactive forms and Arabic/English i18n
+- [tasks-BE-main](https://github.com/abuoismal/tasks-BE-main) — Node.js/Express task management API with JWT auth, Swagger docs and an in-memory demo mode that runs from a clean clone
+- [anglar2](https://github.com/abuoismal/anglar2) — Angular 19 e-commerce app with SSR, PrimeNG, cart and a local demo catalog that runs from a clean clone
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouismail)
-- [Portfolio](https://abuoismal.github.io)
-- <!--
-**abuoismal/abuoismal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
